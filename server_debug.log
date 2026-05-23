@@ -1,0 +1,5 @@
+GET / | CWD: C:\Users\user\.gemini\antigravity\scratch\deribit_gex_dashboard | Exists: True
+GET /style.css/ | CWD: C:\Users\user\.gemini\antigravity\scratch\deribit_gex_dashboard | Exists: False
+GET /app.js/ | CWD: C:\Users\user\.gemini\antigravity\scratch\deribit_gex_dashboard | Exists: False
+GET /app.js/ | CWD: C:\Users\user\.gemini\antigravity\scratch\deribit_gex_dashboard | Exists: False
+GET /style.css/ | CWD: C:\Users\user\.gemini\antigravity\scratch\deribit_gex_dashboard | Exists: False
